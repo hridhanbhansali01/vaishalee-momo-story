@@ -2,17 +2,16 @@
 export const cafe = {
   name: "Vaishalee Momo Story",
   tagline: "Momos & Chinese, made fresh",
-  // Placeholder contact details: replace with the cafe's real ones.
-  phoneDisplay: "+91 00000 00000",
-  phoneHref: "tel:+910000000000",
-  addressLines: ["Shop number, street name", "Area, city, PIN code"],
+  phoneDisplay: "+91 86001 77956",
+  phoneHref: "tel:+918600177956",
+  addressLines: ["Westport, Pancard Club Rd, Baner Gaon", "Baner, Pune, Maharashtra 411045"],
   hours: [
     { days: "Monday to Friday", time: "12:00 pm – 10:30 pm" },
     { days: "Saturday and Sunday", time: "11:00 am – 11:00 pm" },
   ],
 } as const;
 
-export const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cafe.name)}`;
+export const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${cafe.name}, ${cafe.addressLines.join(", ")}`)}`;
 
 export type MenuItem = {
   name: string;
