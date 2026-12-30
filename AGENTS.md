@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Cafe details and the menu (name, phone, address, hours, dishes, prices) live only in `src/lib/cafe.ts`; pages read from it. Why: the owner changes these often, and one source keeps pages in agreement.
+- The header and footer render once in `src/routes/__root.tsx`; each page (`/`, `/menu`, `/visit`) is its own route file. Why: shared navigation and per-page sharing previews.
